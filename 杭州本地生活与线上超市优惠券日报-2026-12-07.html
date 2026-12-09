@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>杭州本地生活与线上超市优惠券日报 - 2026-12-07</title>
+<style>
+:root{--ink:#1f2937;--sub:#5b6472;--line:#e4e8ee;--brand:#2f6df6;--brand2:#0aa6a6;--bg:#f5f7fb;--card:#fff;--warn:#b3541e;--warnbg:#fff6ec;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",Arial,sans-serif;line-height:1.75;font-size:15px;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px 60px;}
+header.hero{background:linear-gradient(120deg,#2f6df6 0%,#4f46e5 55%,#0aa6a6 100%);color:#fff;padding:38px 22px 34px;box-shadow:0 6px 20px rgba(47,109,246,.18);}
+.hero-inner{max-width:1080px;margin:0 auto;}
+.hero h1{margin:0 0 10px;font-size:29px;line-height:1.35;letter-spacing:.5px;}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13.5px;opacity:.95;}
+.hero .badge{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:2px 10px;border-radius:99px;}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:24px 0 8px;box-shadow:0 2px 10px rgba(20,40,80,.04);}
+.intro h2{margin:0 0 10px;font-size:17px;color:var(--brand);}
+.section{margin-top:30px;}
+.section>h2{font-size:21px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);display:flex;align-items:center;gap:10px;}
+.sec-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:var(--brand);color:#fff;font-size:14px;flex:none;}
+.section-note{margin:0 0 14px;color:var(--sub);font-size:13.5px;}
+.field{display:flex;gap:12px;padding:6px 0;border-bottom:1px dashed #eef1f5;}
+.field:last-child{border-bottom:none;}
+.field-label{flex:0 0 92px;color:var(--brand2);font-weight:700;font-size:13.5px;padding-top:2px;}
+.field-label.warn{color:var(--warn);}
+.field-value{flex:1;min-width:0;word-break:break-word;}
+.field-value a,.coupon-link a{color:var(--brand);text-decoration:none;word-break:break-all;}
+.field-value a:hover,.coupon-link a:hover{text-decoration:underline;}
+.coupon-box{background:#fffdf7;border:1px solid #f0e2c4;border-left:4px solid #f5a623;border-radius:12px;padding:18px 20px;box-shadow:0 2px 10px rgba(20,40,80,.04);}
+.coupon-line{white-space:pre-wrap;word-break:break-word;min-height:1.6em;font-size:14.5px;}
+.coupon-group{font-weight:800;color:#a86400;margin:6px 0 2px;letter-spacing:.3px;}
+.coupon-link{margin-left:2px;}
+.coupon-link .arrow{margin-right:4px;}
+.coupon-empty{height:.85em;min-height:.85em;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:16px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:0 2px 10px rgba(20,40,80,.04);break-inside:avoid;}
+.card h3{margin:0 0 10px;font-size:16px;line-height:1.5;color:#17324d;}
+.card-num{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:22px;padding:0 5px;margin-right:8px;border-radius:6px;background:#e8f0ff;color:var(--brand);font-size:12px;vertical-align:1px;}
+.card-tag{display:inline-block;margin-left:8px;padding:1px 8px;background:#e6f7f6;color:#0a7f7f;border-radius:99px;font-size:11.5px;vertical-align:2px;}
+.tips{margin:0;padding:0;list-style:none;counter-reset:t;}
+.tips li{counter-increment:t;position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px 12px 50px;margin-bottom:10px;break-inside:avoid;}
+.tips li:before{content:counter(t);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--brand2);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;}
+.tips strong{display:block;color:#17324d;font-size:15px;}
+.tips span{color:var(--sub);font-size:14px;}
+code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12.5px;}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:#8a93a3;font-size:12.5px;text-align:center;}
+@media(max-width:720px){.hero h1{font-size:23px;}.card-grid{grid-template-columns:1fr;}.field{flex-direction:column;gap:2px;}.field-label{flex:auto;}.wrap{padding:0 12px 40px;}}
+@page{size:A4;margin:12mm 11mm;}
+@media print{
+  body{background:#fff;font-size:11.5pt;}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .hero{padding:20px 0 16px;box-shadow:none;}
+  .wrap{max-width:none;padding:0;}
+  .intro,.card,.coupon-box,.tips li{box-shadow:none;}
+  .section{margin-top:18px;}
+  .card-grid{display:block;}
+  .card{margin-bottom:12px;padding:12px 14px;}
+  .section>h2{break-after:avoid;}
+  h1,h2,h3{break-after:avoid;}
+  a{color:#1f4ed8 !important;text-decoration:none;}
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hero-inner">
+  <h1>杭州本地生活与线上超市优惠券日报 - 2026-12-07</h1>
+  <div class="meta"><span class="badge">生成日期 2026-12-07（周一）</span><span>覆盖：外卖/出行神券 · 杭州本地生活 · 线上超市</span><span>来源：接口原文 + 公开可查活动</span></div>
+</div></header>
+<div class="wrap">
+  <div class="intro"><h2>日报说明</h2><div class="field"><div class="field-label">生成日期</div><div class="field-value">2026-12-07（周一）</div></div><div class="field"><div class="field-label">覆盖范围</div><div class="field-value">外卖/出行神券、杭州本地生活、线上超市（小象超市、美团买菜/优选、大润发、京东超市、天猫超市、盒马）</div></div><div class="field"><div class="field-label">信息口径</div><div class="field-value">神券板块为接口返回原文；其他板块均来自公开可查页面，并标注领取方式、来源与时效。</div></div><div class="field"><div class="field-label warn">重要提示</div><div class="field-value"><strong>券量、地区、账号资格实时变化；第三方线报/口令类信息仅作线索，领取前请以对应 App 活动页为准，本文不构成领取成功保证。</strong></div></div></div>
+  <section class="section"><h2><span class="sec-num">01</span>外卖 / 出行神券（接口原文，逐字逐行保留）</h2><p class="section-note">以下为接口 &lt;code&gt;text&lt;/code&gt; 字段原文，按原换行逐行保留；请按顺序点蓝字领取。（以上为接口原文，未改写、未压缩成一行、未修改任何链接。）</p><div class="coupon-box">
+<div class="coupon-line">宝，今日神券已备好~</div>
+<div class="coupon-line">外卖 + 打车都有，点下方蓝字领取</div>
+<div class="coupon-line coupon-empty"></div>
+<div class="coupon-line coupon-group">---- 【淘宝闪购】 ----</div>
+<div class="coupon-line">🧧[先领]淘宝闪购15-14红包</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="https://market.m.taobao.com/app/starlink/wakeup-transit/pages/download?star_id=9249&amp;slk_force_set_request=true&amp;scene=5dd591e2b00941e192f4bfb62652b09b" target="_blank" rel="noopener">https://market.m.taobao.com/app/starlink/wakeup-transit/pages/download?star_id=9249&amp;slk_force_set_request=true&amp;scene=5dd591e2b00941e192f4bfb62652b09b</a></div>
+<div class="coupon-line">🧧[再领]淘宝闪购学生专属福利</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="https://market.m.taobao.com/app/starlink/wakeup-transit/pages/download?star_id=8889&amp;slk_force_set_request=true&amp;scene=9e19ec51119e4d58a2b34cc8cb1e8b1b" target="_blank" rel="noopener">https://market.m.taobao.com/app/starlink/wakeup-transit/pages/download?star_id=8889&amp;slk_force_set_request=true&amp;scene=9e19ec51119e4d58a2b34cc8cb1e8b1b</a></div>
+<div class="coupon-line coupon-empty"></div>
+<div class="coupon-line coupon-group">---- 【美团外卖】 ----</div>
+<div class="coupon-line">🧧[先领]美团外卖日常红包</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="http://dpurl.cn/3phQIsmz" target="_blank" rel="noopener">http://dpurl.cn/3phQIsmz</a></div>
+<div class="coupon-line">🧧[再领]美团外卖叠加神券</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="http://dpurl.cn/YLDtH48z" target="_blank" rel="noopener">http://dpurl.cn/YLDtH48z</a></div>
+<div class="coupon-line">🧧[再领]美团买药享好价</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="http://dpurl.cn/7moLTGfz" target="_blank" rel="noopener">http://dpurl.cn/7moLTGfz</a></div>
+<div class="coupon-line">🧧[再领]美团爆款酒店3折起</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="http://dpurl.cn/91eY9olz" target="_blank" rel="noopener">http://dpurl.cn/91eY9olz</a></div>
+<div class="coupon-line coupon-empty"></div>
+<div class="coupon-line coupon-group">---- 【京东外卖】 ----</div>
+<div class="coupon-line">🧧[先领]京东外卖红包</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="https://u.jd.com/5rPgoX5" target="_blank" rel="noopener">https://u.jd.com/5rPgoX5</a></div>
+<div class="coupon-line">🧧[再领]京东外卖神券</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="https://u.jd.com/5D0CXFR" target="_blank" rel="noopener">https://u.jd.com/5D0CXFR</a></div>
+<div class="coupon-line coupon-empty"></div>
+<div class="coupon-line coupon-group">---- 【打车券】 ----</div>
+<div class="coupon-line">🧧[先领]滴滴打车低至5折</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="https://vv.didi.cn/mk9wne2?source_id=3c317407c328fb16392e&amp;ref_from=dunion" target="_blank" rel="noopener">https://vv.didi.cn/mk9wne2?source_id=3c317407c328fb16392e&amp;ref_from=dunion</a></div>
+<div class="coupon-line">🧧[再领]花小猪打车立减8元</div>
+<div class="coupon-line coupon-link"><span class="arrow">👉</span><a href="https://x.huaxz.cn/db0MExp?source_id=3c317407c328fb16392e&amp;ref_from=dunion" target="_blank" rel="noopener">https://x.huaxz.cn/db0MExp?source_id=3c317407c328fb16392e&amp;ref_from=dunion</a></div>
+<div class="coupon-line coupon-empty"></div>
+<div class="coupon-line">每天可领一次，建议收藏；打车券领取后请到对应 App 卡包查看</div>
+</div></section>
+  <section class="section"><h2><span class="sec-num">02</span>杭州本地生活板块</h2><div class="card-grid"><article class="card"><h3><span class="card-num">01</span>浙江冬季文旅消费券（覆盖杭州）</h3><div class="fields"><div class="field"><div class="field-label">优惠内容</div><div class="field-value">全省推出 415 项惠民政策，统筹发放 <strong>1790.8 万元文旅消费券</strong>；中国银联、云闪付投入 1000 万元补贴，为超 60 个景区提供 7 折游玩权益；诗画浙江文旅惠民卡新增 14 处景区优惠，199 元可解锁 300 多家景区商圈超万元权益。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">具体券以活动页面、云闪付 App 及携程/同程/飞猪等 OTA 平台活动页为准；惠民卡按发卡方页面购买。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">腾讯新闻《为什么冬天要来浙江——2026年全省冬季文旅消费季在衢州启幕》（2026-12-02）；原文链接：<a href="https://news.qq.com/rain/a/20261202A074Z900" target="_blank" rel="noopener">https://news.qq.com/rain/a/20261202A074Z900</a> 。宁波广电网《“冬游”福利来了！这个冬天，浙江不止滑雪泡温泉》（2026-12）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">2026 年冬季文旅消费季期间，具体截止以各活动页为准。</div></div></div></article>
+<article class="card"><h3><span class="card-num">02</span>杭州市民卡“市民码”惠民权益</h3><div class="fields"><div class="field"><div class="field-label">优惠内容</div><div class="field-value">扫“市民码”乘坐公交、地铁、水上巴士最低 5 折；全年畅游 27 个景点，文旅惠民价 29.9 元；校园健身扫码即入。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">下载“杭州市民卡”App，申领/使用市民码。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">小米应用商店“杭州市民卡”官方应用介绍（更新 2026-12-04，<a href="https://m.app.mi.com/details?id=com.smk" target="_blank" rel="noopener">https://m.app.mi.com/details?id=com.smk</a>）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">App 长期展示权益；具体景点、折扣与价格以 App 内页面为准。</div></div></div></article>
+<article class="card"><h3><span class="card-num">03</span>社保卡岁末回馈：美团 / 小象超市 / 券包（杭州符合条件的社保卡用户可查）</h3><div class="fields"><div class="field"><div class="field-label">优惠内容</div><div class="field-value">工商银行、农业银行、邮储银行、光大银行社保卡持卡人（须为银联卡、金融功能已激活、卡片状态正常）可 1 元购美团单车月卡（价值 35 元）、1 元购美团小象超市年卡（价值 98 元）、1 元购美团健康年卡（价值 79 元）、0.01 元购 64 元美团优惠券包。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">云闪付 App → 权益精选 → 顶部轮播图或“银行专区—社保卡岁末回馈活动” → 按社保卡所属银行入口领取。名额每周一 0 时释放，先到先得。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">中国银联官方微信公众号文章《社保卡岁末回馈，美团单车月卡、小象超市年卡1元即享！》（内容转发自中国银联）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">2026-11-23 至 2026-12-31；券包自领取起 7 天有效（旅游度假券 15 天），年卡到账起 365 天有效。</div></div></div></article>
+<article class="card"><h3><span class="card-num">04</span>银行支付立减：美团 / 外卖 / 大众点评 / 小象买菜</h3><div class="fields"><div class="field"><div class="field-label">优惠内容</div><div class="field-value">邮储乡村振兴借记卡在美团、外卖、大众点评、小象买菜使用美团支付，满 20 减 8 元；每日 8 点起，日限 2000 名额，每周 1 次、共 5 次。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">美团支付时选择邮储乡村振兴借记卡；剩余名额可在银行或云闪付 App 查询。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">第三方刷卡指南汇总（龙券网 2026-12-01、赚客吧、惊雨文化羊毛村 2026-12-04）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">第三方汇总口径为至 2027-02-20；名额有限。</div></div>
+<div class="field"><div class="field-label warn">标注</div><div class="field-value"><strong>第三方线报，非银行官网原文</strong>，领取前请在邮储银行 App 或美团支付页核实。</div></div></div></article>
+<article class="card"><h3><span class="card-num">05</span>支付宝“消费圈”茶咖 / 饮品低价（杭州是否可用需自测）</h3><div class="fields"><div class="field"><div class="field-label">优惠内容</div><div class="field-value">支付宝 App 搜索“消费圈”进入本地优惠页，部分饮品 0.1 元起；搜“神券”可查看“茶咖自由卡”0 元开通、1 元喝奶茶（到店消费，地区与品类不同）。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">支付宝 App 搜索“消费圈”/“神券”，按页面下单。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">第三方福利汇总《2026年12月1日 领1个月爱奇艺……1元开盒马会员……》（tejia.de / 微信公众号“全民淘福利”，2026-12-01）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">页面实时变动；原文标注“部分刷新了，自测”。</div></div>
+<div class="field"><div class="field-label warn">标注</div><div class="field-value"><strong>第三方线报，非支付宝官方公告</strong>，杭州门店是否参与以页面为准。</div></div></div></article></div></section>
+  <section class="section"><h2><span class="sec-num">03</span>线上超市板块</h2><div class="card-grid"><article class="card"><h3><span class="card-num">01</span>小象超市（原美团买菜）</h3><div class="fields"><div class="field"><div class="field-label">已核实权益</div><div class="field-value">① 中国银联社保卡岁末回馈中，1 元购小象超市年卡（价值 98 元），见“杭州本地生活板块第 3 条”；② 邮储乡村振兴借记卡美团支付满 20 减 8，适用于小象买菜/小象超市，见第 4 条。</div></div>
+<div class="field"><div class="field-label">新人福利</div><div class="field-value">微信小程序搜索“小象超市”，新客可领多张满减券，前 3 单免配送费；券额、门槛与有效期以下单页面为准。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">美团 App / 小象超市 App / 微信小程序“小象超市” → 新人礼包或“我的—优惠券”。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">微信公众号《线上超市薅羊毛：朴朴、小象新人前几单……》（2026-12）；PP3 小象超市 App 介绍（2026-12-02）；腾讯新闻/界面新闻关于“原美团买菜 2023 年 12 月升级为小象超市、已覆盖杭州”的报道（2026-04）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">新人权益长期有效，以账号与页面展示为准。</div></div>
+<div class="field"><div class="field-label warn">地区排除</div><div class="field-value">什么值得买社区披露的“每天 10 点领 108-8 / 200-16 / 360-30 券包”活动<strong>仅限上海消费用户</strong>（活动期 2026-10-01 至 2027-02-28），<strong>杭州不适用</strong>。</div></div></div></article>
+<article class="card"><h3><span class="card-num">02</span>美团买菜 / 美团优选</h3><div class="fields"><div class="field"><div class="field-label">状态说明</div><div class="field-value">美团买菜已于 2023 年 12 月升级为“小象超市”；据 2026 年社区团购报道，美团优选已于 2025 年 12 月全面关停，2026 年不再作为可用领券平台。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">原美团买菜用户请转至“小象超市”查看新人券与活动；美团优选不再列券。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">山西新闻网《太原即时零售业或迎来格局重塑》（2026-06-13）；新浪看点《2026社区团购优惠活动怎么薅最划算？》（2026）；腾讯新闻/界面新闻（2026-04-26/27）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">状态信息，非限时券。</div></div></div></article>
+<article class="card"><h3><span class="card-num">03</span>大润发 / 大润发优鲜</h3><div class="fields"><div class="field"><div class="field-label">优惠内容</div><div class="field-value">① 新用户注册送 50 元优惠券；② 会员中心—领券中心可领全场券/生鲜券，门店海报示例含满 29 减 10、满 49 减 12、满 69 减 10、满 79 减 20 等；③ 周五半价日券（示例：12/4 领券、12/4–12/6 核销）；④ 支付宝“碰一下”领维达指定商品 5 元券。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">大润发优鲜 App / 微信小程序 → 会员中心 → 领券中心；支付宝扫门店二维码领 5 元券。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">大润发优鲜 App 介绍页（多特软件站 2026-12-02）；大润发门店公众号促销海报（2026-12-02 至 12-08）；大润发&amp;维达&amp;支付宝活动公众号推文（2026-11-25 至 12-08）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">新客券长期；12 月门店活动多为 12/2–12/8，部分已临近结束；支付宝维达活动至 2026-12-08。</div></div>
+<div class="field"><div class="field-label warn">地区说明</div><div class="field-value">支付宝维达活动在来源中列举的适用区域为广东、广西、海南、云南、贵州、福建、四川、重庆、江西赣州，<strong>未包含杭州</strong>；杭州请以“大润发优鲜”App 内本地门店券为准。</div></div></div></article>
+<article class="card"><h3><span class="card-num">04</span>京东超市</h3><div class="fields"><div class="field"><div class="field-label">优惠内容</div><div class="field-value">双 12 全品类券常见档位满 200 减 25、满 1500 减 220、满 3000 减 450；每日无门槛红包；商超/生鲜/粮油/零食等品类券；PLUS 会员专属补贴。国补资格至 2026-12-31。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">京东 App 搜索【福利777】【福利333】【领券580】【红包到手101】【红包599】【会员700】等进入会场（口令以 App 当前可搜为准）；品类入口可搜【超市100】【商超888】【生鲜888】【粮油666】【零食100】。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">大众网、新浪财经、黄冈新闻网、金昌新闻网等 2026-12 双 12 攻略汇总（第三方媒体）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">双 12 主活动 2026-12-04 0 点至 12-13 24 点，高峰 12-11 20 点至 12-12 24 点；国补至 12-31。</div></div>
+<div class="field"><div class="field-label warn">标注</div><div class="field-value"><strong>口令类信息来自第三方媒体，存在时效与账号差异</strong>，搜不到属正常，请以 App 当前会场与结算页为准。</div></div></div></article>
+<article class="card"><h3><span class="card-num">05</span>天猫超市</h3><div class="fields"><div class="field"><div class="field-label">优惠内容</div><div class="field-value">双 12 官方立减约 12%，叠加超级红包、消费券、优惠券；猫超“超级补贴频道”可领 39-6 等券，周五至周日“超级买返品类日”礼金补贴至高 15%。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">淘宝 App 搜索【红包惊喜来】【红包领到手】【冬天美美6622】等领红包/淘金币；进入天猫超市首页或“超级补贴频道”领券。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">52趣折网、情侣小站、新浪财经 2026-12 双 12 汇总（第三方媒体）。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">双 12 活动 2026-12-04 20 点至 12-14 24 点；返场至 12-14 23:59，之后接双旦礼遇季至 12-25。</div></div>
+<div class="field"><div class="field-label">跨区域线上补贴</div><div class="field-value">淘宝—天猫超市搜索“西咸新区消费券”，活动商品使用支付宝付款可享折上立减 7%，最高省千元，无需提前领券；来源：西咸新区管委会官网（2026-11-27 起）、陕西日报（2026-12-02）。<strong>是否适用杭州用户以会场页面为准</strong>。</div></div></div></article>
+<article class="card"><h3><span class="card-num">06</span>盒马</h3><div class="fields"><div class="field"><div class="field-label">常规权益</div><div class="field-value">X 会员可在盒马 App 领券中心每周领专属券（通常每周 6 张，面额动态），享会员日 88 折、0 门槛免运费、晚间折扣等。</div></div>
+<div class="field"><div class="field-label">近期线报</div><div class="field-value">报道称淘宝 88VIP 可领 90 天免费盒马 X 会员权益，或以 88 元开通 X 黄金会员年卡（原价 256/258 元）；另有“1 元开 1 个月盒马会员免配送费”的第三方线报，需改地址至特定地点，<strong>非官方且需自测</strong>。</div></div>
+<div class="field"><div class="field-label">银行叠加</div><div class="field-value">浦发 62 借记卡通过云闪付在盒马消费满 50 减 5 元，每月 1 次，至 2026-12-31（来源：惊雨文化羊毛村 12.4 刷卡指南，第三方）。</div></div>
+<div class="field"><div class="field-label">领取方式</div><div class="field-value">盒马 App → 我的 → 会员/领券中心；88VIP 权益在淘宝 88VIP 页面查看；银行优惠在云闪付/浦发银行 App 查看详情。</div></div>
+<div class="field"><div class="field-label">来源</div><div class="field-value">新浪看点《盒马山姆优惠攻略2026》、喜马拉雅《盒马十周年，会员大地震？》、线报酷 2026-12-01、tejia.de/全民淘福利 2026-12-01。</div></div>
+<div class="field"><div class="field-label">时效</div><div class="field-value">会员权益长期；88VIP 活动与 1 元开会员为近期线报，随时可能结束。</div></div></div></article></div></section>
+  <section class="section"><h2><span class="sec-num">04</span>使用建议</h2><ol class="tips"><li><strong>先领券再下单</strong><span>外卖/打车券每日可领，建议收藏本文每日领取。</span></li><li><strong>优先官方渠道</strong><span>本文中标为“第三方线报”的口令和入口，仅在对应 App 能搜到、结算页显示抵扣时才有效。</span></li><li><strong>核对地区与资格</strong><span>小象上海券、大润发维达券、西咸新区券等均有明确地区限制，杭州用户请先确认是否适用。</span></li><li><strong>按需凑单</strong><span>满减券只在订单接近门槛且商品为刚需时才值得凑，避免为凑单多花钱。</span></li></ol></section>
+  <footer>本日报由公开信息整理，券量、地区与账号资格实时变化；领取前请以对应平台活动页为准。</footer>
+</div>
+</body>
+</html>
